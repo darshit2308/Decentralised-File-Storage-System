@@ -1,0 +1,19 @@
+Commands: 
+1) forge build -> Compile the program
+2) Open a terminal, firstly, write 'foundryup' -> This installs all your anvil , and other imp commands
+3) Now, type anvil. This starts a local blockchain
+4) Open another terminal, and write this command to deploy you contract on a local blokcchain.
+5) After running the local blockchain, you need to add all those information on metamask
+    a) Open metamask.
+    b) Add custom network
+    c) Network Name -> Any
+    d) RPC URL -> http://127.0.0.1:8545/
+    e) Thats it, it is created !
+6) To deploy the smart contract:
+    forge script script/DeployUpload.s.sol \
+  --rpc-url http://127.0.0.1:8545 \
+  --private-key 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80 \
+  --broadcast
+
+7) Install -> npm i ethers
+8) npm i axios (Helps in interaction with Pinata)

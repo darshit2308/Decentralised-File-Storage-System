@@ -1,0 +1,21 @@
+[profile.default]
+# 1. Solidity version
+solc_version = "0.8.26"
+
+# 2. Where your contracts live
+src = "src"
+
+# 3. Where compiled output (ABIs + bytecode) go
+out = "frontend/src/artifacts"
+
+# 4. Libraries and dependencies
+libs = ["lib"]
+
+# 5. Configure local chain (Anvil)
+# You don’t configure this here — Foundry auto-handles it when you run `anvil`
+# But you can specify default RPC URLs if needed:
+# rpc_endpoints = { local = "http://127.0.0.1:8545" }
+
+# Optional: Compiler optimizations (same as Hardhat)
+optimizer = true
+optimizer_runs = 200
